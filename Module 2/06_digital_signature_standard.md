@@ -192,3 +192,14 @@ This confirms that the signature is mathematically valid for the received messag
 - Public key is used for verification.
 - Provides authentication, integrity and non-repudiation.
 - Does not provide confidentiality.
+- 
+## **Important Exam Questions – Topic 6 and 7**
+
+Prepare these questions for revision:
+
+1. Explain Digital Signature Standard (DSS) with a neat diagram.
+2. Explain the Digital Signature Algorithm (DSA), including signature generation and verification.
+3. What is a digital signature? Explain its advantages and applications.
+
+
+*Note for syllabus accuracy:* The DSA explanation above covers the traditional DSS commonly taught in cryptography courses. Modern NIST DSS standards have evolved, so DSA's current approval status for generating new signatures differs from older textbook descriptions.

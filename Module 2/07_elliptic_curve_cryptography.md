@@ -293,15 +293,10 @@ This table shows why ECC is preferred in many applications where smaller key siz
 
 Prepare these questions for revision:
 
-1. Explain Digital Signature Standard (DSS) with a neat diagram.
-2. Explain the Digital Signature Algorithm (DSA), including signature generation and verification.
-3. What is a digital signature? Explain its advantages and applications.
-4. Explain Elliptic Curve Cryptography (ECC) with its mathematical equation.
-5. Explain point addition, point doubling and scalar multiplication in ECC.
-6. Explain the working of ECDH and ECDSA.
-7. Compare RSA and ECC.
-8. Explain the advantages, disadvantages and applications of ECC.
+1. Explain Elliptic Curve Cryptography (ECC) with its mathematical equation.
+2. Explain point addition, point doubling and scalar multiplication in ECC.
+3. Explain the working of ECDH and ECDSA.
+4. Compare RSA and ECC.
+5. Explain the advantages, disadvantages and applications of ECC.
 
 **Exam preparation tip:** For DSS, focus on signature generation and verification. For ECC, focus on the curve equation, mathematical operations, key generation, ECDH and ECDSA. These are the core concepts of both topics.
-
-*Note for syllabus accuracy:* The DSA explanation above covers the traditional DSS commonly taught in cryptography courses. Modern NIST DSS standards have evolved, so DSA's current approval status for generating new signatures differs from older textbook descriptions.
