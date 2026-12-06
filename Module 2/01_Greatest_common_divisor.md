@@ -18,7 +18,7 @@ Common factors = 1, 2, 3, 6
 
 Therefore,
 
-\\[ \boxed{GCD(12,18)=6} \\]
+\[ \boxed{GCD(12,18)=6} \]
 
 ## **2. Methods to Find GCD**
 
@@ -32,17 +32,17 @@ In this method, we express each number as a product of prime factors and multipl
 
 Step 1: Prime factorization.
 
-\\[ 24=2^3\times3 \\]
+\[ 24=2^3\times3 \]
 
-\\[ 36=2^2\times3^2 \\]
+\[ 36=2^2\times3^2 \]
 
 Step 2: Select common prime factors with the smallest powers.
 
-\\[ GCD=2^2\times3^1 \\]
+\[ GCD=2^2\times3^1 \]
 
-\\[ =4\times3 \\]
+\[ =4\times3 \]
 
-\\[ \boxed{GCD=12} \\]
+\[ \boxed{GCD=12} \]
 
 ### **Method 2: Euclidean Algorithm**
 
@@ -56,27 +56,27 @@ The last non-zero remainder is the GCD.
 
 Step 1:
 
-\\[ 252=105\times2+42 \\]
+\[ 252=105\times2+42 \]
 
 Step 2:
 
-\\[ 105=42\times2+21 \\]
+\[ 105=42\times2+21 \]
 
 Step 3:
 
-\\[ 42=21\times2+0 \\]
+\[ 42=21\times2+0 \]
 
 Since the remainder is now zero, the last non-zero remainder is 21.
 
 Final Answer
 
-\\[ \boxed{GCD(252,105)=21} \\]
+\[ \boxed{GCD(252,105)=21} \]
 
 ## **3. Properties of GCD**
 
 1. GCD of two numbers is always a positive integer (for nonzero inputs).
-2. \\(GCD(a,b)=GCD(b,a)\\) — order does not matter.
-3. \\(GCD(a,0)=|a|\\).
+2. \(GCD(a,b)=GCD(b,a)\) — order does not matter.
+3. \(GCD(a,0)=|a|\).
 4. If GCD of two numbers is 1, they are called **coprime numbers** or relatively prime numbers.
 5. GCD of two consecutive integers is always 1.
 
@@ -86,11 +86,11 @@ GCD plays an important role in public key cryptography, especially in the RSA al
 
 - It is used to check whether two numbers are coprime.
 - It helps determine whether a modular inverse exists.
-- In RSA, the public exponent \\(e\\) must satisfy:
+- In RSA, the public exponent \(e\) must satisfy:
 
-\\[ GCD(e,\phi(n))=1 \\]
+\[ GCD(e,\phi(n))=1 \]
 
-Here, \\(\phi(n)\\) is Euler's Totient Function.
+Here, \(\phi(n)\) is Euler's Totient Function.
 
 This condition ensures that the required private exponent can be calculated.
 

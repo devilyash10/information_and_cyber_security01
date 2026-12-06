@@ -53,7 +53,8 @@ Multiply both prime numbers.
 
 Choose a number \(e\) such that:
 
-\[ 1\<e<\\phi(n) \]
+\[ 1 < e < \phi(n)
+ \]
 
 And:
 
@@ -185,37 +186,37 @@ Decryption Successful
 
 | Operation         | Formula                              |
 | ----------------- | ------------------------------------ |
-| Calculate modulus | \\(n=p\times q\\)                    |
-| Euler's Totient   | \\(\phi(n)=(p-1)(q-1)\\)             |
-| Public exponent   | \\(GCD(e,\phi(n))=1\\)               |
-| Private exponent  | \\(d\times e\equiv1\pmod{\phi(n)}\\) |
-| Encryption        | \\(C=M^e\mod n\\)                    |
-| Decryption        | \\(M=C^d\mod n\\)                    |
+| Calculate modulus | \(n=p\times q\)                    |
+| Euler's Totient   | \(\phi(n)=(p-1)(q-1)\)             |
+| Public exponent   | \(GCD(e,\phi(n))=1\)               |
+| Private exponent  | \(d\times e\equiv1\pmod{\phi(n)}\) |
+| Encryption        | \(C=M^e\mod n\)                    |
+| Decryption        | \(M=C^d\mod n\)                    |
 
 ## **Quick Revision – RSA Algorithm**
 
 **Key Generation**
 
-- Select two prime numbers \\(p,q\\).
-- Calculate \\(n=p\times q\\).
-- Calculate \\(\phi(n)\\).
-- Choose \\(e\\) such that GCD is 1.
-- Calculate \\(d\\), the modular inverse of \\(e\\).
+- Select two prime numbers \(p,q\).
+- Calculate \(n=p\times q\).
+- Calculate \(\phi(n)\).
+- Choose \(e\) such that GCD is 1.
+- Calculate \(d\), the modular inverse of \(e\).
 
 **Encryption**
 
-\\[ C=M^e\mod n \\]
+\[ C=M^e\mod n \]
 
 **Decryption**
 
-\\[ M=C^d\mod n \\]
+\[ M=C^d\mod n \]
 
 **Remember for exams:**
 
 - RSA is an asymmetric cryptographic algorithm.
-- Public key = \\((e,n)\\).
-- Private key = \\((d,n)\\).
+- Public key = \((e,n)\).
+- Private key = \((d,n)\).
 - Security depends on the difficulty of factoring large integers.
-- The Extended Euclidean Algorithm helps calculate the private exponent \\(d\\).
+- The Extended Euclidean Algorithm helps calculate the private exponent \(d\).
 
 **Important:** The numerical example uses very small prime numbers only for learning. Real RSA uses much larger keys and secure padding schemes such as OAEP for encryption and PSS for signatures.

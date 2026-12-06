@@ -153,7 +153,7 @@ Cryptographic hash functions are expected to provide three important security pr
 **Collision Attack**
 
 - Finds two different inputs with the same hash.
-- Formula: \\(H(M_1)=H(M_2)\\).
+- Formula: \(H(M_1)=H(M_2)\).
 - Birthday attack is an important collision-finding technique.
 
 **Three Security Properties**

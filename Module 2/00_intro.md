@@ -1,6 +1,5 @@
-# **Module 2 – Public Key Cryptography and Modulo Arithmetic**
+# **Module 2 – Public Key Cryptography**
 
-We will cover these topics one by one in syllabus order, using simple explanations and exam-oriented examples.
 
 ## **1. Public Key Cryptography**
 
