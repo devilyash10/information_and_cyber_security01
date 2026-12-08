@@ -43,25 +43,25 @@ It commonly uses **challenge-response protocols** and Message Authentication Cod
 
 ### **Working**
 
-Suppose Alice and Bob want to authenticate each other using a shared secret key \\(K\\).
+Suppose Alice and Bob want to authenticate each other using a shared secret key \(K\).
 
 ![alt text](image-5.png)
 
 **Step 1: Shared Secret**
 
-Alice and Bob already possess the same secret key \\(K\\).
+Alice and Bob already possess the same secret key \(K\).
 
 **Step 2: Alice Sends Challenge**
 
 Alice generates a random number (nonce) and sends it to Bob.
 
-\\[ N_A=\text{Random Number} \\]
+\[ N_A=\text{Random Number} \]
 
 **Step 3: Bob Responds**
 
 Bob generates a response using the shared secret key and Alice's challenge.
 
-\\[ R_B=MAC(K,N_A) \\]
+\[ R_B=MAC(K,N_A) \]
 
 Bob sends this response to Alice.
 
@@ -73,13 +73,13 @@ If the received MAC matches the calculated MAC, Alice authenticates Bob.
 
 **Step 5: Bob Sends Challenge**
 
-Bob generates his own random number \\(N_B\\) and sends it to Alice.
+Bob generates his own random number \(N_B\) and sends it to Alice.
 
 **Step 6: Alice Responds**
 
 Alice calculates:
 
-\\[ R_A=MAC(K,N_B) \\]
+\[ R_A=MAC(K,N_B) \]
 
 She sends the response to Bob.
 
@@ -135,20 +135,20 @@ Suppose Alice and Bob want to authenticate each other using asymmetric cryptogra
 
 Both Alice and Bob generate their public-private key pairs.
 
-- Alice has \\(Public_A\\) and \\(Private_A\\).
-- Bob has \\(Public_B\\) and \\(Private_B\\).
+- Alice has \(Public_A\) and \(Private_A\).
+- Bob has \(Public_B\) and \(Private_B\).
 
 Their public keys are shared through trusted digital certificates.
 
 **Step 2: Alice Sends a Challenge**
 
-Alice generates a random nonce \\(N_A\\) and sends it to Bob.
+Alice generates a random nonce \(N_A\) and sends it to Bob.
 
 **Step 3: Bob Signs the Challenge**
 
 Bob signs the challenge using his private key.
 
-\\[ S_B=Sign(Private_B,N_A) \\]
+\[ S_B=Sign(Private_B,N_A) \]
 
 Bob sends the signature and his certificate to Alice.
 
@@ -160,13 +160,13 @@ If verification succeeds, Alice authenticates Bob.
 
 **Step 5: Bob Sends a Challenge**
 
-Bob generates another random nonce \\(N_B\\) and sends it to Alice.
+Bob generates another random nonce \(N_B\) and sends it to Alice.
 
 **Step 6: Alice Signs the Challenge**
 
 Alice signs the challenge using her private key.
 
-\\[ S_A=Sign(Private_A,N_B) \\]
+\[ S_A=Sign(Private_A,N_B) \]
 
 She sends the signature and her certificate to Bob.
 

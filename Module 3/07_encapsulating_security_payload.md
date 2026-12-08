@@ -25,7 +25,7 @@ It is commonly used in VPNs to secure communication over the Internet.
 
 An ESP packet consists of the following fields:
 
-## **ESP Packet Structure**
+
 ![alt text](image-13.png)
 
 ### **Explanation of ESP Fields**
